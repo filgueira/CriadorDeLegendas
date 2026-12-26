@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller / Build
+build/
+dist/
+*.spec
+*.exe
+
+# Ficheiros de vídeo e legendas locais
+*.mkv
+*.mp4
+*.avi
+*.mov
+*.webm
+*.m4v
+*.ts
+*.m2ts
+*.wmv
+*.flv
+*.srt
+*.ass
+*.ssa
+*.vtt
